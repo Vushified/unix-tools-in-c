@@ -26,7 +26,7 @@ int main(int argc, char *argv[])
         }
         else
         {
-            fprintf(stderr, "file open successfull\n");
+           // fprintf(stderr, "file open successfull\n");
         }
 
         int c;
@@ -45,7 +45,7 @@ int main(int argc, char *argv[])
         }
         else
         {
-            fprintf(stderr, "file close successfull\n");
+            //fprintf(stderr, "file close successfull\n");
         }
     }
 

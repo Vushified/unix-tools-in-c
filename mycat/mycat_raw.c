@@ -4,7 +4,10 @@
 #include <fcntl.h>
 #include <unistd.h>
 
+#ifndef Buf_Size
 #define Buf_Size 4096
+#endif
+
 static int copy_fd(int, const char *);
 
 int main(int argc, char *argv[])
