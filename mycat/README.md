@@ -135,7 +135,6 @@ I compared my output against the real `cat` with `cmp` (no output means identica
 
 - `mycat_stdio.c`: version 1, using the C library
 - `mycat_raw.c`: version 2, using system calls directly
-- `testfile.txt`, `testfile2.txt`: small files used for testing
 
 ## Reproducing the measurements
 
